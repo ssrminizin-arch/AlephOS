@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="pt-BR" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Color scheme for browser native elements (scrollbars, inputs, etc.) -->
+    <meta name="color-scheme" content="light dark" />
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/png" href="/images/favicon/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/images/favicon/favicon.svg" />
+    <link rel="shortcut icon" href="/images/favicon/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/favicon/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="alephos" />
+    <link rel="manifest" href="/images/favicon/site.webmanifest" />
+
+    <!-- SEO Meta Tags -->
+    <title>AlephOS | Produtividade pessoal</title>
+    <meta name="description" content="Aplicativo de produtividade pessoal com calendário, notas, Kanban, planilhas e terminal com IA. Seus dados ficam no dispositivo. Não precisa de conta." />
+    <meta name="keywords" content="alephos, productivity, dashboard, local-first, privacy-first, task management, calendar, kanban, notes, spreadsheet, ai terminal, pwa, offline, react, typescript" />
+    <meta name="author" content="Equipe AlephOS" />
+
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+
+    <meta property="og:title" content="AlephOS | Produtividade pessoal" />
+    <meta property="og:description" content="Aplicativo de produtividade pessoal com calendário, notas, Kanban, planilhas e terminal com IA. Seus dados ficam no dispositivo." />
+    <meta property="og:image" content="/images/og-image.png" />
+    <meta property="og:image:alt" content="Painel do AlephOS com calendário, notas, quadros Kanban e widgets" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:site_name" content="AlephOS" />
+    <meta property="og:locale" content="pt_BR" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <meta name="twitter:title" content="AlephOS | Produtividade pessoal" />
+    <meta name="twitter:description" content="Aplicativo de produtividade pessoal com calendário, notas, Kanban, planilhas e terminal com IA. Seus dados ficam no dispositivo." />
+    <meta name="twitter:image" content="/images/og-image.png" />
+    <meta name="twitter:image:alt" content="Painel do AlephOS com calendário, notas, quadros Kanban e widgets" />
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "AlephOS",
+      "description": "Aplicativo de produtividade pessoal com calendário, notas, Kanban, planilhas e terminal com IA. Seus dados ficam no dispositivo.",
+      "applicationCategory": "ProductivityApplication",
+      "operatingSystem": "Qualquer sistema com navegador web",
+      "browserRequirements": "Requer JavaScript. Funciona no Chrome, Firefox, Safari e Edge.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "AlephOS",
+        "url": "https://github.com/ssrminizin-arch/AlephOS"
+      },
+      "image": "/images/og-image.png",
+      "screenshot": "/images/og-image.png",
+      "featureList": "Calendário, notas, quadros Kanban, planilhas, terminal com IA, clima, mapas, controle de horas, Pomodoro, favoritos e contatos",
+      "softwareVersion": "1.5.0",
+      "license": "https://opensource.org/licenses/MIT"
+    }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Leaflet CSS (for map widget) -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin="" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+
+    <!-- Leaflet JS (for map widget) -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+      crossorigin=""></script>
+
+    <!-- Cloudflare Web Analytics -->
+    <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "f9662dda3d0442cbba5cfdc500fa0878"}'></script>
+    <!-- End Cloudflare Web Analytics -->
+  </body>
+</html>
