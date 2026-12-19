@@ -126,10 +126,4 @@ Use o endereço mostrado no terminal. O aplicativo pode ser instalado como PWA e
 | Testes | Vitest e testes de navegador hospedados no GitHub Actions |
 | Lint | ESLint 10 |
 
-## Contribuições e créditos
-
-O AlephOS é uma adaptação independente do [NeumanOS](https://github.com/travisjneuman/neumanos), para português do Brasil. Este repositório é mantido por ssrminizin-arch. O código original continua sob a [licença MIT](LICENSE), cujo aviso de copyright foi preservado.
-
-Para contribuir com o projeto original, consulte [CONTRIBUTING.md](CONTRIBUTING.md). Os guias do projeto em `docs/` e os canais oficiais permanecem disponíveis no idioma original.
-
 [GitHub](https://github.com/ssrminizin-arch/AlephOS) | [Issues](https://github.com/ssrminizin-arch/AlephOS/issues)
